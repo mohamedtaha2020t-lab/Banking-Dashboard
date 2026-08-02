@@ -15,3 +15,16 @@ This project is an interactive Banking Dashboard built using Microsoft Power BI.
 - DAX
 
 ## Dashboard Preview
+## Dashboard Preview
+
+### Overview
+![Overview](overview_sprin2.png)
+
+### Customer Analysis
+![Customer](customer_sprnit2.png)
+
+### Loans Analysis
+![Loans](loans_sprint2.png)
+
+### Transactions
+![Transactions](transaction.png)
