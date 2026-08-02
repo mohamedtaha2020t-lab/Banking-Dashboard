@@ -24,8 +24,7 @@ This project is an interactive Banking Dashboard built using Microsoft Power BI.
 ![Customer](customer_sprnit2.png)
 
 ### Loans Analysis
-<img src="loans_sprint2.png"
-width="900">
+![loans](./loans_sprint2.png)
 
 ### Transactions
 ![Transactions](transaction.png)
